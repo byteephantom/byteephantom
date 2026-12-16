@@ -101,20 +101,6 @@ Loading...
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteephantom/byteephantom/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteephantom/byteephantom/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/byteephantom/byteephantom/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 I'm open to **internships**, collaborations and data-project discussions.
