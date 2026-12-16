@@ -127,6 +127,64 @@ def build_activity():
     return "\n".join(lines) or "- No recent public activity"
 
 
+def gql(query, variables):
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": query, "variables": variables}).encode(),
+        headers={
+            "Authorization": f"Bearer {TOKEN}",
+            "User-Agent": "readme-updater",
+            "Content-Type": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def build_contrib():
+    q = """
+    query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          totalCommitContributions
+          contributionCalendar {
+            totalContributions
+            weeks { contributionDays { date contributionCount } }
+          }
+        }
+      }
+    }"""
+    data = gql(q, {"login": USER})["data"]["user"]["contributionsCollection"]
+    cal = data["contributionCalendar"]
+    days = [d for w in cal["weeks"] for d in w["contributionDays"]]
+    days.sort(key=lambda d: d["date"])
+    today = datetime.now(timezone.utc).date().isoformat()
+    days = [d for d in days if d["date"] <= today]
+
+    longest = run = 0
+    for d in days:
+        run = run + 1 if d["contributionCount"] > 0 else 0
+        longest = max(longest, run)
+
+    current = 0
+    for i, d in enumerate(reversed(days)):
+        if d["contributionCount"] > 0:
+            current += 1
+        elif i == 0:  # aaj abhi tak 0 ho to streak mat todo
+            continue
+        else:
+            break
+
+    return (
+        "<div align=\"center\">\n\n"
+        f"![Contributions](https://img.shields.io/badge/Contributions_(last_year)-{cal['totalContributions']}-2ea44f?style=for-the-badge&logo=github)\n"
+        f"![Commits](https://img.shields.io/badge/Commits-{data['totalCommitContributions']}-0e75b6?style=for-the-badge)\n"
+        f"![Current Streak](https://img.shields.io/badge/Current_Streak-{current}_days-ff6b35?style=for-the-badge)\n"
+        f"![Longest Streak](https://img.shields.io/badge/Longest_Streak-{longest}_days-8957e5?style=for-the-badge)\n\n"
+        "</div>"
+    )
+
+
 def main():
     with open(README, encoding="utf-8") as f:
         text = f.read()
@@ -136,6 +194,7 @@ def main():
     text = replace_block(text, "REPOS", build_latest(repos))
     text = replace_block(text, "ALLREPOS", build_all(repos))
     text = replace_block(text, "ACTIVITY", build_activity())
+    text = replace_block(text, "CONTRIB", build_contrib())
 
     with open(README, "w", encoding="utf-8") as f:
         f.write(text)
