@@ -1,66 +1,92 @@
 <div align="center">
 
-# Hi, I'm Ayush Kumar 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ayush%20Kumar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Science%20Aspirant&descAlignY=58&descSize=20" width="100%" />
 
-### Aspiring Data Analyst & Data Scientist
+<a href="https://github.com/byteephantom">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=I+turn+messy+data+into+business+decisions;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+Machine+Learning;Building+end-to-end+analytics+projects;Open+to+Data+Analyst+%2F+Data+Science+internships" alt="Typing SVG" />
+</a>
 
-*I turn messy data into decisions: SQL, Python, Power BI and Machine Learning.*
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayushk24-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushk24)
-[![GitHub](https://img.shields.io/badge/GitHub-byteephantom-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/byteephantom)
+[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+![Profile Views](https://komarev.com/ghpvc/?username=byteephantom&label=Profile+Views&color=0e75b6&style=for-the-badge)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Sc. Computer Science & Data Analytics student
-- 🎯 Building end-to-end data projects to land **Data Analyst / Data Scientist internships**
-- 📊 I like projects that answer real business questions: churn, revenue, customer behavior
-- 📚 Currently preparing for **GATE DA 2027** and strengthening ML + statistics
-- 🏅 Oracle certified (OCI Data Science Professional, OCI Foundations Associate)
+```python
+class Ayush:
+    role      = "B.Sc. Computer Science & Data Analytics Student"
+    focus     = ["Data Analytics", "Machine Learning", "NLP", "BI Dashboards"]
+    certified = ["Oracle OCI Data Science Professional", "Oracle OCI Foundations Associate"]
+    preparing = "GATE DA 2027"
+    looking_for = "Data Analyst / Data Scientist internships"
+
+    def motto(self):
+        return "Every dataset has a story. I find it, model it, and ship it."
+```
+
+---
+
+## 📈 Live Snapshot
+
+<!--STATS:START-->
+Loading...
+<!--STATS:END-->
+
+---
+
+## 🚀 Latest Projects
+
+> Ye section **automatically update** hota hai. Jis repo me naya push hota hai wo upar aa jata hai.
+
+<!--REPOS:START-->
+Loading...
+<!--REPOS:END-->
+
+<details>
+<summary><b>📂 View all public repositories</b></summary>
+<br/>
+
+<!--ALLREPOS:START-->
+Loading...
+<!--ALLREPOS:END-->
+
+</details>
+
+---
+
+## ⚡ Recent Activity
+
+<!--ACTIVITY:START-->
+Loading...
+<!--ACTIVITY:END-->
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages & Querying**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-**Data Analysis & ML**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-
-**Visualization & Apps**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Tools**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| 📉 [**Telecom Churn Intelligence**](https://github.com/byteephantom/telecom-churn-intelligence) | Churn prediction with revenue-at-risk modeling and A/B testing, deployed as a dashboard | Python, Scikit-learn, SciPy, Streamlit |
-| 📈 [**SaaS Product & Customer Analytics**](https://github.com/byteephantom/saas-product-customer-analytics) | End-to-end analysis of subscriptions, revenue, churn, product usage and support performance | Python, SQL, SQLite, Power BI |
-| 🛒 [**Olist E-commerce Analysis**](https://github.com/byteephantom/olist-ecommerce-analysis) | RFM segmentation, delivery delay analysis and review NLP on 99k+ orders, with an interactive dashboard | Python, NLP, Plotly Dash |
-| 🎬 [**Movie Recommendation System**](https://github.com/byteephantom/Movie-recommendation-system) | Content-based recommender using cosine similarity on the TMDB dataset | Python, Streamlit |
-| 📺 [**Netflix Content Analysis**](https://github.com/byteephantom/Netflix-content-analysis) | EDA, hypothesis testing and probability analysis on Netflix's content library | Python, Statistics |
+</div>
 
 ---
 
@@ -68,30 +94,36 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=byteephantom&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=byteephantom&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=byteephantom&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=byteephantom&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🌱 Currently
+## 🐍 Contribution Snake
 
-- 🔨 Building portfolio projects around NLP, moderation systems and AI cost analytics
-- 📖 Deepening ML, statistics and SQL for interviews
-- 🤝 Open to **Data Analyst / Data Science internships**
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byteephantom/byteephantom/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byteephantom/byteephantom/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/byteephantom/byteephantom/output/github-snake-dark.svg" />
+</picture>
+
+</div>
 
 ---
 
-## 📫 Let's Connect
+## 🤝 Let's Connect
 
-I'm happy to chat about data projects, internships or collaboration.
+I'm open to **internships**, collaborations and data-project discussions.
 
 - 💼 LinkedIn: [linkedin.com/in/ayushk24](https://linkedin.com/in/ayushk24)
 - 📧 Email: *your-email@example.com*
 
 <div align="center">
 
-⭐ *If you like my work, a star on a repo goes a long way!* ⭐
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" />
 
 </div>
