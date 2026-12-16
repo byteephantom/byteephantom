@@ -9,7 +9,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayushk24-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushk24)
-[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)]()
 ![Profile Views](https://komarev.com/ghpvc/?username=byteephantom&label=Profile+Views&color=0e75b6&style=for-the-badge)
 
 </div>
@@ -134,7 +134,7 @@ class Ayush:
 I'm open to **internships**, collaborations and data-project discussions.
 
 - 💼 LinkedIn: [linkedin.com/in/ayushk24](https://linkedin.com/in/ayushk24)
-- 📧 Email: *your-email@example.com*
+-  Instagram:  [instagram.com/ayush.8r](https://www.instagram.com/ayush.8r/)
 
 <div align="center">
 
