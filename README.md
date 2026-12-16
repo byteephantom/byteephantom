@@ -35,13 +35,7 @@ class Ayush:
 ## 📈 Live Snapshot
 
 <!--STATS:START-->
-<div align="center">
-
-![Repos](https://img.shields.io/badge/Public_Repos-13-2ea44f?style=for-the-badge)
-![Stars](https://img.shields.io/badge/Stars_Earned-5-f1c40f?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Auto--updated-16_Dec_2026,_14:57_UTC-0e75b6?style=for-the-badge)
-
-</div>
+Loading...
 <!--STATS:END-->
 
 ---
@@ -51,14 +45,7 @@ class Ayush:
 > Ye section **automatically update** hota hai. Jis repo me naya push hota hai wo upar aa jata hai.
 
 <!--REPOS:START-->
-| Project | About | Language | ⭐ | Updated |
-|---|---|---|---|---|
-| [**custtomer_intellegence_app**](https://github.com/byteephantom/custtomer_intellegence_app) | No description yet | Jupyter Notebook | 0 | 4d ago |
-| [**saas-product-customer-analytics**](https://github.com/byteephantom/saas-product-customer-analytics) | End-to-end SaaS analytics project using Python, SQL, SQLite, and Power BI to analyze customer behavior, subscriptions, revenue, churn, product usage, and support performance. | Jupyter Notebook | 0 | 2mo ago |
-| [**olist-ecommerce-analysis**](https://github.com/byteephantom/olist-ecommerce-analysis) | End-to-end e-commerce analytics on 99k+ Olist orders - RFM segmentation, delivery delay analysis, NLP on reviews, and interactive Plotly Dash dashboard.  | Jupyter Notebook | 0 | 3mo ago |
-| [**Movie-recommendation-system**](https://github.com/byteephantom/Movie-recommendation-system) | Content-based movie recommendation system using Cosine Similarity on TMDB dataset, deployed with Streamlit. | Jupyter Notebook | 0 | 3mo ago |
-| [**telecom-churn-intelligence**](https://github.com/byteephantom/telecom-churn-intelligence) | Telecom Customer Churn Prediction with Revenue-at-Risk Modeling & A/B Testing / Python / Scikit-learn / SciPy / Streamlit | Jupyter Notebook | 0 | 3mo ago |
-| [**twitter-sentiment-tracker**](https://github.com/byteephantom/twitter-sentiment-tracker) | No description yet | Jupyter Notebook | 0 | 4mo ago |
+Loading...
 <!--REPOS:END-->
 
 <details>
@@ -66,21 +53,7 @@ class Ayush:
 <br/>
 
 <!--ALLREPOS:START-->
-| Repository | Language | ⭐ | Last push |
-|---|---|---|---|
-| [custtomer_intellegence_app](https://github.com/byteephantom/custtomer_intellegence_app) | Jupyter Notebook | 0 | 4d ago |
-| [saas-product-customer-analytics](https://github.com/byteephantom/saas-product-customer-analytics) | Jupyter Notebook | 0 | 2mo ago |
-| [olist-ecommerce-analysis](https://github.com/byteephantom/olist-ecommerce-analysis) | Jupyter Notebook | 0 | 3mo ago |
-| [Movie-recommendation-system](https://github.com/byteephantom/Movie-recommendation-system) | Jupyter Notebook | 0 | 3mo ago |
-| [telecom-churn-intelligence](https://github.com/byteephantom/telecom-churn-intelligence) | Jupyter Notebook | 0 | 3mo ago |
-| [twitter-sentiment-tracker](https://github.com/byteephantom/twitter-sentiment-tracker) | Jupyter Notebook | 0 | 4mo ago |
-| [Netflix-content-analysis](https://github.com/byteephantom/Netflix-content-analysis) | Jupyter Notebook | 1 | 4mo ago |
-| [Capstone-Project-Web](https://github.com/byteephantom/Capstone-Project-Web) | CSS | 1 | 5mo ago |
-| [js-youtube](https://github.com/byteephantom/js-youtube) | - | 0 | 6mo ago |
-| [Youtube-trending-analytics-with-ML](https://github.com/byteephantom/Youtube-trending-analytics-with-ML) | Jupyter Notebook | 2 | 1y ago |
-| [IPL-DATA-ANALYSIS](https://github.com/byteephantom/IPL-DATA-ANALYSIS) | Jupyter Notebook | 1 | 1y ago |
-| [Capstone-Project-1](https://github.com/byteephantom/Capstone-Project-1) | Python | 0 | 1y ago |
-| [Attendance-Logger](https://github.com/byteephantom/Attendance-Logger) | Python | 0 | 1y ago |
+Loading...
 <!--ALLREPOS:END-->
 
 </details>
@@ -90,8 +63,7 @@ class Ayush:
 ## ⚡ Recent Activity
 
 <!--ACTIVITY:START-->
-- 🔨 Pushed 1 commit to [byteephantom/custtomer_intellegence_app](https://github.com/byteephantom/custtomer_intellegence_app) · _4d ago_
-- 🔨 Pushed 1 commit to [byteephantom/custtomer_intellegence_app](https://github.com/byteephantom/custtomer_intellegence_app) · _6d ago_
+Loading...
 <!--ACTIVITY:END-->
 
 ---
@@ -120,12 +92,9 @@ class Ayush:
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=byteephantom&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=byteephantom&theme=tokyonight&hide_border=true" />
-
-</div>
+<!--CONTRIB:START-->
+Loading...
+<!--CONTRIB:END-->
 
 ---
 
@@ -134,7 +103,7 @@ class Ayush:
 I'm open to **internships**, collaborations and data-project discussions.
 
 - 💼 LinkedIn: [linkedin.com/in/ayushk24](https://linkedin.com/in/ayushk24)
--  Instagram:  [instagram.com/ayush.8r](https://www.instagram.com/ayush.8r/)
+- 📧 Email: **
 
 <div align="center">
 
