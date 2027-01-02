@@ -23,7 +23,6 @@ class Ayush:
     role      = "B.Sc. Computer Science & Data Analytics Student"
     focus     = ["Data Analytics", "Machine Learning", "NLP", "BI Dashboards"]
     certified = ["Oracle OCI Data Science Professional", "Oracle OCI Foundations Associate"]
-    preparing = "GATE DA 2027"
     looking_for = "Data Analyst / Data Scientist internships"
 
     def motto(self):
