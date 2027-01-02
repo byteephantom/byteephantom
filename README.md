@@ -39,7 +39,7 @@ class Ayush:
 
 ![Repos](https://img.shields.io/badge/Public_Repos-14-2ea44f?style=for-the-badge)
 ![Stars](https://img.shields.io/badge/Stars_Earned-5-f1c40f?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Auto--updated-01_Jan_2027,_19:08_UTC-0e75b6?style=for-the-badge)
+![Updated](https://img.shields.io/badge/Auto--updated-02_Jan_2027,_01:44_UTC-0e75b6?style=for-the-badge)
 
 </div>
 <!--STATS:END-->
@@ -132,7 +132,7 @@ class Ayush:
 
 ![Contributions](https://img.shields.io/badge/Contributions_(last_year)-114-2ea44f?style=for-the-badge&logo=github)
 ![Commits](https://img.shields.io/badge/Commits-105-0e75b6?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current_Streak-4_days-ff6b35?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current_Streak-0_days-ff6b35?style=for-the-badge)
 ![Longest Streak](https://img.shields.io/badge/Longest_Streak-4_days-8957e5?style=for-the-badge)
 
 </div>
