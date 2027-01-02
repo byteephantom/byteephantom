@@ -30,19 +30,6 @@ class Ayush:
         return "Every dataset has a story. I find it, model it, and ship it."
 ```
 
----
-
-## 📈 Live Snapshot
-
-<!--STATS:START-->
-<div align="center">
-
-![Repos](https://img.shields.io/badge/Public_Repos-14-2ea44f?style=for-the-badge)
-![Stars](https://img.shields.io/badge/Stars_Earned-5-f1c40f?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Auto--updated-02_Jan_2027,_09:41_UTC-0e75b6?style=for-the-badge)
-
-</div>
-<!--STATS:END-->
 
 ---
 
